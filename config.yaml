@@ -1,0 +1,22 @@
+camera:
+  source: 0
+  width: 640
+  height: 480
+
+roi:
+  x1: 100
+  y1: 100
+  x2: 540
+  y2: 420
+
+thresholds:
+  idle_minutes: 3
+  break_minutes: 5
+  absence_seconds: 10
+
+logging:
+  csv_path: logs/operator_log.csv
+  db_path: logs/operator_log.db
+
+alerts:
+  email_enabled: false
